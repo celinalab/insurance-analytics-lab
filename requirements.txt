@@ -1,4 +1,4 @@
 numpy>=1.24
 pandas>=2.0
 matplotlib>=3.7
-chainladder>=0.8  # verify.py 검증용
+chainladder>=0.10  # verify.py 검증용 (week02는 내장 데이터 clrd2025 사용)
