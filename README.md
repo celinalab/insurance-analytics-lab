@@ -9,6 +9,7 @@
 | 주차 | 주제 | 핵심 키워드 | 언어 |
 |---|---|---|---|
 | [01](week01-chain-ladder/) | Chain Ladder로 IBNR 준비금 추정 | 손해율 삼각형, 개발계수, Mack 표준오차 | Python |
+| [02](week02-bornhuetter-ferguson/) | Bornhuetter-Ferguson과 Chain Ladder 비교 | 예상손해율, Cape Cod, 요율 변화 반영, 백테스트 | Python |
 
 앞으로의 계획은 [ROADMAP.md](ROADMAP.md)를 참고하세요.
 
