@@ -6,7 +6,7 @@
 ## 1단계 · 준비금과 손해 개발 (12월~1월)
 - [x] W01 Chain Ladder로 IBNR 준비금 추정 + Mack 표준오차
 - [ ] W02 Bornhuetter-Ferguson 방법과 Chain Ladder 비교 (예상손해율을 쓰면 무엇이 달라지나)
-- [ ] W03 부트스트랩으로 준비금 분포 만들기 (ODP bootstrap)
+- [x] W03 부트스트랩으로 준비금 분포 만들기 (ODP bootstrap)
 - [ ] W04 R ChainLadder로 W01~W03 재현 + 결과 비교 리포트
 
 ## 2단계 · 손해 분포와 요율 산출 (2월~3월)
