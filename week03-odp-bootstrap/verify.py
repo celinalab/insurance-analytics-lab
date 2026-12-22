@@ -57,7 +57,13 @@ try:
     N = 10_000
     ours, _ = bootstrap(inc_df, N, adjust="hat", process=False, seed=2026)
     ours = ours.sum(axis=1)
-    boot = cl.BootstrapODPSample(n_sims=N, hat_adj=True, random_state=2026).fit(cl.load_sample("genins"))
+    import inspect
+
+    kw = dict(n_sims=N, hat_adj=True, random_state=2026)
+    # 최신 버전에는 과정 오차 옵션(process_dist)이 있다. 모수 오차만 비교하려고 끈다.
+    if "process_dist" in inspect.signature(cl.BootstrapODPSample).parameters:
+        kw["process_dist"] = None
+    boot = cl.BootstrapODPSample(**kw).fit(cl.load_sample("genins"))
     pkg = cl.Chainladder().fit(boot.resampled_triangles_).ibnr_.sum("origin").values.ravel()
     assert abs(float(boot.scale_) - phi) < 1e-6, "산포모수 불일치"
     d_mean = ours.mean() / pkg.mean() - 1
