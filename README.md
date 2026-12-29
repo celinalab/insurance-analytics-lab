@@ -9,6 +9,7 @@
 | 주차 | 주제 | 핵심 키워드 | 언어 |
 |---|---|---|---|
 | [01](week01-chain-ladder/) | Chain Ladder로 IBNR 준비금 추정 | 손해율 삼각형, 개발계수, Mack 표준오차 | Python |
+| [04](week04-r-chainladder/) | R ChainLadder로 W01~W03 재현 + 결과 비교 | 도전자 모형 검증, BootChainLadder, 1년 CDR(Merz-Wüthrich) | R |
 
 앞으로의 계획은 [ROADMAP.md](ROADMAP.md)를 참고하세요.
 
