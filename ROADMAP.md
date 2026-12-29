@@ -7,7 +7,7 @@
 - [x] W01 Chain Ladder로 IBNR 준비금 추정 + Mack 표준오차
 - [ ] W02 Bornhuetter-Ferguson 방법과 Chain Ladder 비교 (예상손해율을 쓰면 무엇이 달라지나)
 - [ ] W03 부트스트랩으로 준비금 분포 만들기 (ODP bootstrap)
-- [ ] W04 R ChainLadder로 W01~W03 재현 + 결과 비교 리포트
+- [x] W04 R ChainLadder로 W01~W03 재현 + 결과 비교 리포트
 
 ## 2단계 · 손해 분포와 요율 산출 (2월~3월)
 - [ ] W05 손해 심도(severity) 분포 적합: 로그정규, 감마, 파레토

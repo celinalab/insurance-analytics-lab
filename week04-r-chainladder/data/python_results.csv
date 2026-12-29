@@ -1,0 +1,19 @@
+week,key,item,python_value,source
+W01,w01_ibnr_total,총 IBNR (Chain Ladder),18680856,week01 README 결과 표
+W01,w01_mack_se_total,총 IBNR Mack 표준오차,2447095,week01 README 결과 표
+W01,w01_ibnr_2010,2010 사고연도 IBNR,4625811,week01 README 결과 표
+W01,w01_ibnr_latest5,총 IBNR (최근 5개 대각선),18518168,week01 README 민감도 표 (--latest 5)
+W01,w01_ibnr_latest3,총 IBNR (최근 3개 대각선),17897559,week01 README 민감도 표 (--latest 3)
+W02,w02_f12,Erie 1→2년차 개발계수,1.821,week02 README 결과 표
+W02,w02_elr_mature,Erie BF 예상손해율 (1998~2002 경험),0.777,week02 README 결과 표
+W02,w02_elr_capecod,Erie Cape Cod 예상손해율,0.703,week02 README 결과 표
+W02,w02_res_cl,Erie 전체 준비금 CL,262475,week02 README 결과 표
+W02,w02_res_bf,Erie 전체 준비금 BF,341519,week02 README 결과 표
+W02,w02_res_capecod,Erie 전체 준비금 Cape Cod,309065,week02 README 결과 표
+W02,w02_res_bf_rate8,Erie 전체 준비금 BF + 요율 연 8% 반영,256282,week02 README 결과 표 (--rate-change 0.08)
+W02,w02_res_actual,Erie 실제 준비금 (10년차 지급 - 현재),245354,week02 README 결과 표
+W03,w03_odp_se,ODP 해석적 예측오차,2945646,week03 README 결과 표
+W03,w03_boot_mean,부트스트랩 평균 (1만 회),18923128,week03 README 결과 표 (seed 2026)
+W03,w03_boot_sd,부트스트랩 표준편차 (1만 회),3073388,week03 README 결과 표 (seed 2026)
+W03,w03_boot_p75,부트스트랩 75% 분위수,20816955,week03 README 분위수 표 (seed 2026)
+W03,w03_boot_p995,부트스트랩 99.5% 분위수,28092572,week03 README 분위수 표 (seed 2026)
