@@ -9,6 +9,7 @@
 | 주차 | 주제 | 핵심 키워드 | 언어 |
 |---|---|---|---|
 | [01](week01-chain-ladder/) | Chain Ladder로 IBNR 준비금 추정 | 손해율 삼각형, 개발계수, Mack 표준오차 | Python |
+| [03](week03-odp-bootstrap/) | ODP 부트스트랩으로 준비금 분포 만들기 | 과대산포 포아송, 피어슨 잔차, 분위수(75%·99.5%) | Python |
 
 앞으로의 계획은 [ROADMAP.md](ROADMAP.md)를 참고하세요.
 
